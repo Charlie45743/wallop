@@ -1,0 +1,8 @@
+// node tools/music.mjs [song keys]  renders the soundtrack to assets/music_<key>.ogg (Opus). Each file carries 0.25 s of run-in and run-out round the loop.
+import fs from 'node:fs';import {execFileSync,spawn} from 'node:child_process';import {SONGS} from './songs.mjs';import {fetchAll,SR} from './inst.mjs';
+const one=process.argv[2]==='-one'&&process.argv[3];
+if(one){const {song}=await import('./synth.mjs');const t=Date.now(),o=song({seed:one.charCodeAt(0)*31+7,...SONGS[one]}),P=SR*.25|0,b=Buffer.alloc((o.N+2*P)*4);for(let i=0;i<o.N+2*P;i++){const j=((i-P)%o.N+o.N)%o.N;b.writeInt16LE(o.L[j]*32767|0,i*4);b.writeInt16LE(o.R[j]*32767|0,i*4+2)}
+ execFileSync('ffmpeg',['-y','-loglevel','error','-f','s16le','-ar',SR,'-ac','2','-i','pipe:0','-c:a','libopus','-b:a','80k','-vbr','on',`assets/music_${one}.ogg`],{input:b,maxBuffer:1e9});
+ fs.writeFileSync(`assets/music_${one}.json`,JSON.stringify({name:SONGS[one].name,at:P/SR,len:o.N/SR,bpm:SONGS[one].bpm}));if(process.env.WAV){fs.mkdirSync(process.env.WAV,{recursive:true});fs.writeFileSync(process.env.WAV+`/${one}.raw`,b)}
+ console.log(one,o.bars+' bars',o.sec.toFixed(1)+'s',o.lufs.toFixed(1)+' LUFS peak '+o.peak.toFixed(2),(fs.statSync(`assets/music_${one}.ogg`).size>>10)+' KB',(Date.now()-t)+'ms',JSON.stringify(o.rep))}
+else{await fetchAll();const ks=process.argv.slice(2).length?process.argv.slice(2):Object.keys(SONGS);let k=0;await Promise.all([0,1,2].map(async()=>{while(k<ks.length){const q=ks[k++];await new Promise((r,j)=>spawn(process.execPath,['tools/music.mjs','-one',q],{stdio:'inherit'}).on('exit',c=>c?j(new Error(q+' failed')):r()))}}))}

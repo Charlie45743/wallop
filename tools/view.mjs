@@ -1,0 +1,2 @@
+import zlib from 'node:zlib';import fs from 'node:fs';import {Img} from './png.mjs';
+export function load(f){const b=fs.readFileSync(f);const w=b.readUInt32BE(16),h=b.readUInt32BE(20);let p=8,d=[];while(p<b.length){const l=b.readUInt32BE(p),t=b.toString('latin1',p+4,p+8);if(t==='IDAT')d.push(b.subarray(p+8,p+8+l));p+=12+l}const r=zlib.inflateSync(Buffer.concat(d)),o=new Img(w,h);for(let y=0;y<h;y++)o.d.set(r.subarray(y*(w*4+1)+1,(y+1)*(w*4+1)),y*w*4);return o}

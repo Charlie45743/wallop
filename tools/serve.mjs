@@ -1,0 +1,2 @@
+import http from 'node:http';import fs from 'node:fs';const P=+process.env.PORT||5190;
+http.createServer((q,s)=>{fs.readFile(new URL('../dist/wallop.html',import.meta.url),(e,d)=>{if(e){s.writeHead(404);return s.end('Run npm run build first')}s.writeHead(200,{'content-type':'text/html; charset=utf-8','cache-control':'no-store'});s.end(d)})}).listen(P,'127.0.0.1',()=>console.log(`Wallop: http://localhost:${P}`));

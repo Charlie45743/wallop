@@ -1,0 +1,6 @@
+node_modules/
+# raw recordings: only needed to rebuild the sounds, which are already in assets/
+audio/*
+!audio/CREDITS.txt
+dist/*
+!dist/wallop.html

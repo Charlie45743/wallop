@@ -1,0 +1,3 @@
+{ "name": "wallop", "version": "1.0.0", "private": true, "type": "module",
+  "scripts": { "bake": "node tools/bake.mjs", "build": "node tools/build.mjs", "start": "node tools/serve.mjs" },
+  "devDependencies": { "esbuild": "^0.25.0" } }

@@ -1,0 +1,326 @@
+Recorded sounds and instruments in Wallop
+
+Every recording below was released by its author on Freesound under CC0 1.0 (public domain).
+https://creativecommons.org/publicdomain/zero/1.0/
+CC0 does not ask for credit. It is given here anyway, with thanks. Each clip was cut, filtered and levelled.
+
+Clips were taken from the FSD50K dataset (Fonseca et al., 2020), https://zenodo.org/records/4060432 (dataset licence CC BY 4.0).
+
+"open_ghost_1.aif" by Heigh-hoo  https://freesound.org/s/9644/
+"squeak duck3.WAV" by samplecat  https://freesound.org/s/11567/
+"squeak duck7.WAV" by samplecat  https://freesound.org/s/11571/
+"1.wav" by adcbicycle  https://freesound.org/s/13842/
+"2.wav" by adcbicycle  https://freesound.org/s/13843/
+"3.wav" by adcbicycle  https://freesound.org/s/13844/
+"4.wav" by adcbicycle  https://freesound.org/s/13856/
+"10.wav" by adcbicycle  https://freesound.org/s/13862/
+"15.wav" by adcbicycle  https://freesound.org/s/13867/
+"Coin dropping.wav" by Jace  https://freesound.org/s/17502/
+"hihat_closed2.wav" by Matias.Reccius  https://freesound.org/s/45056/
+"hihat_closed3.wav" by Matias.Reccius  https://freesound.org/s/45057/
+"hihat_open1.wav" by Matias.Reccius  https://freesound.org/s/45062/
+"hihat_open2.wav" by Matias.Reccius  https://freesound.org/s/45063/
+"hihat_open4.wav" by Matias.Reccius  https://freesound.org/s/45065/
+"crashA.wav" by Matias.Reccius  https://freesound.org/s/45101/
+"pan_hiss.wav" by burriss  https://freesound.org/s/45579/
+"Toms_1.wav" by jesuswaffle  https://freesound.org/s/45899/
+"snaredryelevator2.WAV" by stomachache  https://freesound.org/s/47509/
+"short cheering burst.aif" by payattention  https://freesound.org/s/82800/
+"SD03.WAV" by menegass  https://freesound.org/s/90152/
+"C3 med.wav" by stamperadam  https://freesound.org/s/96083/
+"C4 med.wav" by stamperadam  https://freesound.org/s/96086/
+"C5 med.wav" by stamperadam  https://freesound.org/s/96089/
+"C6 med.wav" by stamperadam  https://freesound.org/s/96092/
+"E3 med.wav" by stamperadam  https://freesound.org/s/96095/
+"E4 med.wav" by stamperadam  https://freesound.org/s/96098/
+"E5 med.wav" by stamperadam  https://freesound.org/s/96101/
+"G#3 med.wav" by stamperadam  https://freesound.org/s/96107/
+"G#4 med.wav" by stamperadam  https://freesound.org/s/96110/
+"G#5 med.wav" by stamperadam  https://freesound.org/s/96113/
+"Thud2.wav" by BMacZero  https://freesound.org/s/96137/
+"reception bell1.mp3" by kleinhirn2000  https://freesound.org/s/96521/
+"Tom Low.wav" by mo_damage  https://freesound.org/s/100940/
+"Wood_Knocks.aif" by RutgerMuller  https://freesound.org/s/103998/
+"Wood_Knocks_3.aif" by RutgerMuller  https://freesound.org/s/104000/
+"Ratchet1.wav" by orestes910  https://freesound.org/s/108849/
+"wind_howling_01.wav" by Fasolt  https://freesound.org/s/113173/
+"Glass Hits floor, breaks, shatters.wav" by issalcake  https://freesound.org/s/115916/
+"Crash.wav" by CBeeching  https://freesound.org/s/116967/
+"Ride_01-24.wav" by CBeeching  https://freesound.org/s/116993/
+"Ride_01.wav" by CBeeching  https://freesound.org/s/117003/
+"carhorn.wav" by ipears1  https://freesound.org/s/118070/
+"4_Knife_Slash_D.wav" by lmbubec  https://freesound.org/s/118795/
+"coin pile.wav" by Eneasz  https://freesound.org/s/118862/
+"Dog Bark 1.wav" by esperri  https://freesound.org/s/118961/
+"Dog Bark 3.wav" by esperri  https://freesound.org/s/118963/
+"cupboard-twang2.aif" by alienistcog  https://freesound.org/s/124431/
+"lightbulb_smash.wav" by pillonoise  https://freesound.org/s/126465/
+"Glass-Hit.wav" by romulofs  https://freesound.org/s/127543/
+"thump (on carpet)" by animationIsaac  https://freesound.org/s/133282/
+"Squeak_two.wav" by majorasflask  https://freesound.org/s/137030/
+"Evil Laugh 1.wav" by ecfike  https://freesound.org/s/137203/
+"Crack_of_branch.wav" by Adam_N  https://freesound.org/s/144890/
+"Crack_of_branch_2.wav" by Adam_N  https://freesound.org/s/144945/
+"Small Explosion" by Cyberios  https://freesound.org/s/145788/
+"Desk Thud.wav" by JWMalahy  https://freesound.org/s/146977/
+"shotgun 2 short.wav" by nukemjustin  https://freesound.org/s/148166/
+"Squelch_4.wav" by Adam_N  https://freesound.org/s/148972/
+"CYMBAL_10_1-2.aif" by mistorcaveman  https://freesound.org/s/154687/
+"Dog Double Bark" by Jace  https://freesound.org/s/155309/
+"Watermelon_Splat3.wav" by lolamadeus  https://freesound.org/s/159663/
+"Kick_01.wav" by TheGoliath  https://freesound.org/s/161760/
+"Shotgun Shot" by LeMudCrab  https://freesound.org/s/163455/
+"pouring water short.wav" by mrbriandesign  https://freesound.org/s/163731/
+"Crack of branch 3.wav" by Adam_N  https://freesound.org/s/164472/
+"Thump 2.wav" by Adam_N  https://freesound.org/s/164584/
+"Car_horn_short.wav" by Adam_N  https://freesound.org/s/164625/
+"Burp 1" by ditroiamusic  https://freesound.org/s/165600/
+"concrete footstep 1" by Yoyodaman234  https://freesound.org/s/166509/
+"coin2.wav" by Skirox  https://freesound.org/s/167564/
+"coin1.wav" by Skirox  https://freesound.org/s/167565/
+"coins_03.wav" by Butilko  https://freesound.org/s/169146/
+"110728_01 (9) seagull.wav" by toiletrolltube  https://freesound.org/s/174895/
+"110724_01 (5) seagull.wav" by toiletrolltube  https://freesound.org/s/174898/
+"Ice Crack 8.wav" by ecfike  https://freesound.org/s/177214/
+"knife cling" by sgarrison2127  https://freesound.org/s/178079/
+"Short Swooshes.wav" by CapsLok  https://freesound.org/s/181263/
+"Eating a Carrot" by iamshort  https://freesound.org/s/181271/
+"Whoosh.wav" by kingsrow  https://freesound.org/s/181577/
+"Whoosh02.wav" by kingsrow  https://freesound.org/s/181578/
+"Crunchy Bites.wav" by CapsLok  https://freesound.org/s/181922/
+"Cannon5.wav" by Isaac200000  https://freesound.org/s/184651/
+"splash5.wav" by tran5ient  https://freesound.org/s/190081/
+"Hi-Hat 2" by Alteration  https://freesound.org/s/191487/
+"Kick_Drum_Hard_#1.wav" by nabz871  https://freesound.org/s/191600/
+"BreakingVase04.wav" by kingsrow  https://freesound.org/s/194682/
+"BreakingVase03.wav" by kingsrow  https://freesound.org/s/194683/
+"BreakingVase02.wav" by kingsrow  https://freesound.org/s/194684/
+"BreakingVase01.wav" by kingsrow  https://freesound.org/s/194685/
+"strike 3 sec.wav" by Littlebrojay  https://freesound.org/s/195439/
+"thunderclap_unprocessed.flac" by Theon144  https://freesound.org/s/195738/
+"SZ_Zombies_04.wav" by PaulMorek  https://freesound.org/s/196718/
+"SZ_Zombies_02.wav" by PaulMorek  https://freesound.org/s/196720/
+"Short Burp" by 01jake1825  https://freesound.org/s/201722/
+"pan hit7.wav" by ryancacophony  https://freesound.org/s/202009/
+"Goblin Cackle.wav" by spookymodem  https://freesound.org/s/202096/
+"Lady gasping in suprise and going "Ooo"" by SoundsExciting  https://freesound.org/s/207325/
+"20131120_LKW_ZoomH1XY.wav" by Soundscape_Leuphana  https://freesound.org/s/208765/
+"Pop.wav" by AnthonyRox  https://freesound.org/s/212974/
+"ceramicCups2.wav" by kikuchiyo  https://freesound.org/s/214186/
+"ceramicCups6.wav" by kikuchiyo  https://freesound.org/s/214188/
+"bee2.wav" by Reitanna  https://freesound.org/s/215363/
+"Door - Creak.wav" by JarredGibb  https://freesound.org/s/219499/
+"Crickets.wav" by michaeljblake  https://freesound.org/s/220281/
+"kick3.wav" by serrasaw  https://freesound.org/s/221016/
+"service bell ring" by AlaskaRobotics  https://freesound.org/s/221515/
+"general birdsong.wav" by keweldog  https://freesound.org/s/223127/
+"Walk Snow" by alegemaate  https://freesound.org/s/231852/
+"surprised gasps.wav" by Reitanna  https://freesound.org/s/232472/
+"Chicken - Buck 1 - 96kHz.wav" by JarredGibb  https://freesound.org/s/233092/
+"Chicken - Buck - 96kHz.wav" by JarredGibb  https://freesound.org/s/233093/
+"Chicken - Buck 2 - 96kHz.wav" by JarredGibb  https://freesound.org/s/233097/
+"Goose - Horn 1 - 96kHz.wav" by JarredGibb  https://freesound.org/s/233099/
+"Goose - Squeak 1 - 96kHz.wav" by JarredGibb  https://freesound.org/s/233100/
+"Pig - Snort 1 - 96kHz.wav" by JarredGibb  https://freesound.org/s/233147/
+"Pig - Snort 10 - 96kHz.wav" by JarredGibb  https://freesound.org/s/233148/
+"Pig - Snort 2 - 96kHz.wav" by JarredGibb  https://freesound.org/s/233156/
+"Pig - Snort 3 - 96kHz.wav" by JarredGibb  https://freesound.org/s/233157/
+"witch (laughing).wav" by ZyryTSounds  https://freesound.org/s/237984/
+"grunt2.wav" by Reitanna  https://freesound.org/s/242622/
+"grunt.wav" by Reitanna  https://freesound.org/s/242623/
+"woosh.wav" by freakinbehemoth  https://freesound.org/s/243400/
+"egg crack5.wav" by Reitanna  https://freesound.org/s/244736/
+"Apple Bite" by phatcorns  https://freesound.org/s/250106/
+"swish twig.wav" by blukotek  https://freesound.org/s/254866/
+"Trash Can Lid" by dauser  https://freesound.org/s/254982/
+"Tin Pan Hit.wav" by Kane53126  https://freesound.org/s/257938/
+"Ice Crack 2" by j_p_higgins  https://freesound.org/s/262634/
+"Walking on Snow " by mamos2  https://freesound.org/s/262699/
+"elk.2.wav" by lwdickens  https://freesound.org/s/263488/
+"swoosh.wav" by PorkMuncher  https://freesound.org/s/263595/
+"creak4.wav" by Reitanna  https://freesound.org/s/264142/
+"creak8.wav" by Reitanna  https://freesound.org/s/264154/
+"Snare 11.wav" by johnthewizar  https://freesound.org/s/264783/
+"Snare 15.wav" by johnthewizar  https://freesound.org/s/264787/
+"Explosion_002.mp3" by cydon  https://freesound.org/s/268556/
+"Explosion_001.mp3" by cydon  https://freesound.org/s/268557/
+"lion_growls.wav" by stratcat322  https://freesound.org/s/270383/
+"default_grass_footstep.3.ogg" by Badkitty67044  https://freesound.org/s/274679/
+"fly-binaural.wav" by echobones  https://freesound.org/s/276549/
+"small explosion" by benjaminharveydesign  https://freesound.org/s/315826/
+"Whimper_Gasp_1_Female" by Drkvixn91  https://freesound.org/s/318078/
+"Fart 11.wav" by Adam_N  https://freesound.org/s/324516/
+"Fart 1.wav" by Adam_N  https://freesound.org/s/324518/
+"Fart 14.wav" by Adam_N  https://freesound.org/s/324521/
+"Beast Roar from raw to finish.wav" by cylon8472  https://freesound.org/s/326743/
+"d5.wav" by hammondman  https://freesound.org/s/333847/
+"c4.wav" by hammondman  https://freesound.org/s/333848/
+"c3.wav" by hammondman  https://freesound.org/s/333849/
+"b4.wav" by hammondman  https://freesound.org/s/333850/
+"g4.wav" by hammondman  https://freesound.org/s/333851/
+"g3.wav" by hammondman  https://freesound.org/s/333852/
+"e4.wav" by hammondman  https://freesound.org/s/333853/
+"e3.wav" by hammondman  https://freesound.org/s/333854/
+"Walking_Sand.wav" by jorgepotter  https://freesound.org/s/335181/
+"music box - wind up 03.wav" by Anthousai  https://freesound.org/s/336606/
+"Explosion008.wav" by klangfabrik  https://freesound.org/s/337298/
+"Soft Wind Blowing.wav" by Aeonemi  https://freesound.org/s/337692/
+"Growling Beast" by pnthr  https://freesound.org/s/341178/
+"Door knock (Hurried)" by Terry93D  https://freesound.org/s/342552/
+"troll heh.wav" by Reitanna  https://freesound.org/s/343981/
+"Male_Death_03" by Artmasterrich  https://freesound.org/s/345450/
+"raven x3" by nielstii  https://freesound.org/s/346318/
+"PUNCH-BOXING-02.wav" by newagesoup  https://freesound.org/s/348243/
+"PUNCH-BOXING-01.wav" by newagesoup  https://freesound.org/s/348244/
+"Glockenspiel_01_d3_01" by cabled_mess  https://freesound.org/s/348874/
+"Glockenspiel_10_f3_01" by cabled_mess  https://freesound.org/s/348880/
+"Glockenspiel_19_a3_01" by cabled_mess  https://freesound.org/s/348891/
+"Glockenspiel_32_c4_01" by cabled_mess  https://freesound.org/s/348911/
+"Glockenspiel_40_e4_01" by cabled_mess  https://freesound.org/s/348918/
+"Chicken squawk.wav" by Zajjman  https://freesound.org/s/349177/
+"Rhinoceros Trumpet Expressive 1" by benjaminharveydesign  https://freesound.org/s/350417/
+"Rhinoceros Trumpet Sudden" by benjaminharveydesign  https://freesound.org/s/350419/
+"1_Ab_f.wav" by j_e_f_f_g  https://freesound.org/s/353458/
+"3_E_f.wav" by j_e_f_f_g  https://freesound.org/s/353469/
+"4_C_f.wav" by j_e_f_f_g  https://freesound.org/s/353473/
+"2_E_f.wav" by j_e_f_f_g  https://freesound.org/s/353476/
+"3_Ab_f.wav" by j_e_f_f_g  https://freesound.org/s/353480/
+"Frog croaking sound effect" by betterchinese  https://freesound.org/s/354132/
+"splat.ogg" by gprosser  https://freesound.org/s/360942/
+"splat2.ogg" by gprosser  https://freesound.org/s/361030/
+"Crow Caw" by josepharaoh99  https://freesound.org/s/361470/
+"Real Snap 23.wav" by lafashion  https://freesound.org/s/361759/
+"Sheep bleating" by zaem  https://freesound.org/s/362283/
+"Pet squeak toy.mp3" by Caitlin_100  https://freesound.org/s/365517/
+"VSH-43-fist-kick-short.wav" by newagesoup  https://freesound.org/s/369084/
+"VSH-44-fist-kick-short.wav" by newagesoup  https://freesound.org/s/369104/
+"Bassoon - staccato - A2 (PSBassoon_A1_v2_rr1.wav)" by Samulis  https://freesound.org/s/372629/
+"Bassoon - staccato - A3 (PSBassoon_A2_v2_rr1.wav)" by Samulis  https://freesound.org/s/372630/
+"Bassoon - staccato - C3 (PSBassoon_C2_v2_rr1.wav)" by Samulis  https://freesound.org/s/372631/
+"Bassoon - staccato - C4 (PSBassoon_C3_v2_rr1.wav)" by Samulis  https://freesound.org/s/372632/
+"Bassoon - staccato - E3 (PSBassoon_E2_v2_rr1.wav)" by Samulis  https://freesound.org/s/372636/
+"Bassoon - staccato - E4 (PSBassoon_E3_v2_rr1.wav)" by Samulis  https://freesound.org/s/372637/
+"Bassoon - staccato - E#2 (PSBassoon_F1_v2_rr1.wav)" by Samulis  https://freesound.org/s/372638/
+"Bassoon - staccato - F#3 (PSBassoon_G2_v2_rr1.wav)" by Samulis  https://freesound.org/s/372639/
+"Bassoon - staccato - F#4 (PSBassoon_G3_v2_rr1.wav)" by Samulis  https://freesound.org/s/372640/
+"Cello Section - tight pizzicato - C2 (pizzT_C1_v2_RR1.wav)" by Samulis  https://freesound.org/s/372726/
+"Cello Section - tight pizzicato - D3 (pizzT_D2_v2_RR1.wav)" by Samulis  https://freesound.org/s/372728/
+"Cello Section - tight pizzicato - F#2 (pizzT_G1_v2_RR1.wav)" by Samulis  https://freesound.org/s/372734/
+"Cello Section - spiccato - A3 (spic_A2_v2_RR1.wav)" by Samulis  https://freesound.org/s/372775/
+"Cello Section - spiccato - B2 (spic_B1_v2_RR1.wav)" by Samulis  https://freesound.org/s/372776/
+"Cello Section - spiccato - C2 (spic_C1_v2_RR1.wav)" by Samulis  https://freesound.org/s/372778/
+"Cello Section - spiccato - E2 (spic_E1_v2_RR1.wav)" by Samulis  https://freesound.org/s/372782/
+"Cello Section - spiccato - E4 (spic_E3_v2_RR1.wav)" by Samulis  https://freesound.org/s/372783/
+"Cello Section - spiccato - F#2 (spic_G1_v1_RR2.wav)" by Samulis  https://freesound.org/s/372799/
+"Cello Section - spiccato - C4 (spic_C3_v2_RR2.wav)" by Samulis  https://freesound.org/s/372805/
+"Cello Section - spiccato - D3 (spic_D2_v2_RR2.wav)" by Samulis  https://freesound.org/s/372806/
+"Cello Section - tremolo - A3 (trem_A2_v2_1.wav)" by Samulis  https://freesound.org/s/372853/
+"Cello Section - tremolo - C4 (trem_C3_v2_1.wav)" by Samulis  https://freesound.org/s/372857/
+"Cello Section - tremolo - D3 (trem_D2_v2_1.wav)" by Samulis  https://freesound.org/s/372858/
+"Cello Section - tremolo - E2 (trem_E1_v2_1.wav)" by Samulis  https://freesound.org/s/372860/
+"Cello Section - tremolo - E#3 (trem_F2_v2_1.wav)" by Samulis  https://freesound.org/s/372862/
+"Clarinet - staccato - A#3 (DCClar_stac_A#2_v3_rr1_sum.wav)" by Samulis  https://freesound.org/s/372975/
+"Clarinet - staccato - D3 (DCClar_stac_D2_v3_rr1_sum.wav)" by Samulis  https://freesound.org/s/372978/
+"Clarinet - staccato - E#3 (DCClar_stac_F2_v3_rr1_sum.wav)" by Samulis  https://freesound.org/s/372982/
+"Clarinet - staccato - E#4 (DCClar_stac_F3_v3_rr1_sum.wav)" by Samulis  https://freesound.org/s/372983/
+"Harp - A2 (KSHarp_A2_mf.wav)" by Samulis  https://freesound.org/s/373555/
+"Harp - A4 (KSHarp_A4_mf.wav)" by Samulis  https://freesound.org/s/373556/
+"Harp - B3 (KSHarp_B3_mf.wav)" by Samulis  https://freesound.org/s/373559/
+"Harp - B5 (KSHarp_B5_mf.wav)" by Samulis  https://freesound.org/s/373560/
+"Harp - C3 (KSHarp_C3_mf.wav)" by Samulis  https://freesound.org/s/373562/
+"Harp - C5 (KSHarp_C5_mf.wav)" by Samulis  https://freesound.org/s/373563/
+"Harp - D2 (KSHarp_D2_mf.wav)" by Samulis  https://freesound.org/s/373564/
+"Harp - D4 (KSHarp_D4_mf.wav)" by Samulis  https://freesound.org/s/373565/
+"Harp - D6 (KSHarp_D6_mf.wav)" by Samulis  https://freesound.org/s/373566/
+"Harp - E3 (KSHarp_E3_mf.wav)" by Samulis  https://freesound.org/s/373567/
+"Harp - E5 (KSHarp_E5_mf.wav)" by Samulis  https://freesound.org/s/373568/
+"Harp - E#2 (KSHarp_F2_mf.wav)" by Samulis  https://freesound.org/s/373569/
+"Harp - E#4 (KSHarp_F4_mf.wav)" by Samulis  https://freesound.org/s/373570/
+"Harp - F#3 (KSHarp_G3_mf.wav)" by Samulis  https://freesound.org/s/373572/
+"Harp - F#5 (KSHarp_G5_mf.wav)" by Samulis  https://freesound.org/s/373573/
+"Timpani - A#2 (Timpani2_Hit_v4_rr1_Sum.wav)" by Samulis  https://freesound.org/s/373919/
+"Timpani - C#3 (Timpani3_Hit_v4_rr1_Sum.wav)" by Samulis  https://freesound.org/s/373920/
+"Timpani - E3 (Timpani4_Hit_v4_rr1_Sum.wav)" by Samulis  https://freesound.org/s/373921/
+"Timpani - F3 (Timpani5_Hit_v4_rr1_Sum.wav)" by Samulis  https://freesound.org/s/373922/
+"Tenor Trombone - staccato - A#3 (tenortbn_stac_A#2_v3_rr1.wav)" by Samulis  https://freesound.org/s/373963/
+"Tenor Trombone - staccato - A#2 (tenortbn_stac_A#1_v4_rr1.wav)" by Samulis  https://freesound.org/s/373969/
+"Tenor Trombone - staccato - E#2 (tenortbn_stac_F1_v4_rr1.wav)" by Samulis  https://freesound.org/s/373972/
+"Tenor Trombone - staccato - E#3 (tenortbn_stac_F2_v4_rr1.wav)" by Samulis  https://freesound.org/s/373973/
+"Tenor Trombone - staccato - E#4 (tenortbn_stac_F3_v3_rr2.wav)" by Samulis  https://freesound.org/s/373995/
+"Tenor Trombone - staccato - A#1 (tenortbn_stac_A#0_v4_rr2.wav)" by Samulis  https://freesound.org/s/373996/
+"Tenor Trombone - staccato - D4 (tenortbn_stac_D3_v4_rr2.wav)" by Samulis  https://freesound.org/s/373998/
+"Trumpet - staccato - A3 (Sum_SHTrumpet_stac_A2_v3_rr1.wav)" by Samulis  https://freesound.org/s/374084/
+"Trumpet - staccato - D#4 (Sum_SHTrumpet_stac_D#3_v3_rr1.wav)" by Samulis  https://freesound.org/s/374088/
+"Trumpet - staccato - E#3 (Sum_SHTrumpet_stac_F2_v3_rr1.wav)" by Samulis  https://freesound.org/s/374090/
+"Trumpet - staccato - A#4 (Sum_SHTrumpet_stac_A#3_v3_rr2.wav)" by Samulis  https://freesound.org/s/374116/
+"Trumpet - staccato - A5 (Sum_SHTrumpet_stac_A4_v3_rr2.wav)" by Samulis  https://freesound.org/s/374118/
+"Trumpet - staccato - C4 (Sum_SHTrumpet_stac_C3_v3_rr2.wav)" by Samulis  https://freesound.org/s/374119/
+"Trumpet - staccato - C6 (Sum_SHTrumpet_stac_C5_v3_rr2.wav)" by Samulis  https://freesound.org/s/374120/
+"Trumpet - staccato - F#4 (Sum_SHTrumpet_stac_G3_v3_rr2.wav)" by Samulis  https://freesound.org/s/374126/
+"Trumpet - sustain - A3 (Sum_SHTrumpet_sus_A2_v3_rr1.wav)" by Samulis  https://freesound.org/s/374154/
+"Trumpet - sustain - A5 (Sum_SHTrumpet_sus_A4_v3_rr1.wav)" by Samulis  https://freesound.org/s/374155/
+"Trumpet - sustain - C4 (Sum_SHTrumpet_sus_C3_v3_rr1.wav)" by Samulis  https://freesound.org/s/374156/
+"Trumpet - sustain - C6 (Sum_SHTrumpet_sus_C5_v3_rr1.wav)" by Samulis  https://freesound.org/s/374157/
+"Trumpet - sustain - D#4 (Sum_SHTrumpet_sus_D#3_v3_rr1.wav)" by Samulis  https://freesound.org/s/374158/
+"Trumpet - sustain - D5 (Sum_SHTrumpet_sus_D4_v3_rr1.wav)" by Samulis  https://freesound.org/s/374159/
+"Trumpet - sustain - E#3 (Sum_SHTrumpet_sus_F2_v3_rr1.wav)" by Samulis  https://freesound.org/s/374160/
+"Trumpet - sustain - E#5 (Sum_SHTrumpet_sus_F4_v3_rr1.wav)" by Samulis  https://freesound.org/s/374161/
+"Trumpet - sustain - F#4 (Sum_SHTrumpet_sus_G3_v3_rr1.wav)" by Samulis  https://freesound.org/s/374162/
+"Violin Section - pizzicato - A3 (VlnEns_Pizz_A2_v2_rr1.wav)" by Samulis  https://freesound.org/s/374500/
+"Violin Section - pizzicato - A4 (VlnEns_Pizz_A3_v2_rr1.wav)" by Samulis  https://freesound.org/s/374501/
+"Violin Section - pizzicato - B3 (VlnEns_Pizz_B2_v2_rr1.wav)" by Samulis  https://freesound.org/s/374502/
+"Violin Section - pizzicato - B5 (VlnEns_Pizz_B4_v2_rr1.wav)" by Samulis  https://freesound.org/s/374503/
+"Violin Section - pizzicato - C5 (VlnEns_Pizz_C4_v2_rr1.wav)" by Samulis  https://freesound.org/s/374504/
+"Violin Section - pizzicato - D4 (VlnEns_Pizz_D3_v2_rr1.wav)" by Samulis  https://freesound.org/s/374505/
+"Violin Section - pizzicato - D6 (VlnEns_Pizz_D5_v2_rr1.wav)" by Samulis  https://freesound.org/s/374506/
+"Violin Section - pizzicato - E5 (VlnEns_Pizz_E4_v2_rr1.wav)" by Samulis  https://freesound.org/s/374507/
+"Violin Section - pizzicato - F4 (VlnEns_Pizz_F#3_v2_rr1.wav)" by Samulis  https://freesound.org/s/374508/
+"Violin Section - pizzicato - F#3 (VlnEns_Pizz_G2_v2_rr1.wav)" by Samulis  https://freesound.org/s/374509/
+"Violin Section - pizzicato - F#5 (VlnEns_Pizz_G4_v2_rr1.wav)" by Samulis  https://freesound.org/s/374510/
+"Violin Section - spiccato - A4 (VlnEns_Spic_A3_v1_rr1.wav)" by Samulis  https://freesound.org/s/374534/
+"Violin Section - spiccato - A3 (VlnEns_Spic_A2_v2_rr1.wav)" by Samulis  https://freesound.org/s/374544/
+"Violin Section - spiccato - C5 (VlnEns_Spic_C4_v2_rr1.wav)" by Samulis  https://freesound.org/s/374548/
+"Violin Section - spiccato - B5 (VlnEns_Spic_B4_v1_rr2.wav)" by Samulis  https://freesound.org/s/374558/
+"Violin Section - spiccato - F4 (VlnEns_Spic_F#3_v1_rr2.wav)" by Samulis  https://freesound.org/s/374563/
+"Violin Section - spiccato - D4 (VlnEns_Spic_D3_v2_rr2.wav)" by Samulis  https://freesound.org/s/374571/
+"Violin Section - spiccato - D6 (VlnEns_Spic_D5_v2_rr2.wav)" by Samulis  https://freesound.org/s/374572/
+"Violin Section - spiccato - F#5 (VlnEns_Spic_G4_v2_rr2.wav)" by Samulis  https://freesound.org/s/374576/
+"Violin Section - tremolo - A4 (VlnEns_Trem_A3_v1.wav)" by Samulis  https://freesound.org/s/374600/
+"Violin Section - tremolo - E5 (VlnEns_Trem_E4_v1.wav)" by Samulis  https://freesound.org/s/374606/
+"Violin Section - tremolo - F#5 (VlnEns_Trem_G4_v1.wav)" by Samulis  https://freesound.org/s/374609/
+"Violin Section - tremolo - B5 (VlnEns_Trem_B4_v2.wav)" by Samulis  https://freesound.org/s/374613/
+"Violin Section - tremolo - C5 (VlnEns_Trem_C4_v2.wav)" by Samulis  https://freesound.org/s/374614/
+"Snare (snare_ff2.wav)" by Samulis  https://freesound.org/s/375349/
+"Snare (snare2_fff_1.wav)" by Samulis  https://freesound.org/s/375405/
+"Cymbals (crash_hit_fff_loose.wav)" by Samulis  https://freesound.org/s/375496/
+"Cymbals (susp_hit_softmall_roll2_cresc.wav)" by Samulis  https://freesound.org/s/375519/
+"Gong (gong_hit_fff.wav)" by Samulis  https://freesound.org/s/375532/
+"Cowbell (cowbell_ff_2.wav)" by Samulis  https://freesound.org/s/375613/
+"Tambourine (tambourine_down_2.wav)" by Samulis  https://freesound.org/s/375716/
+"Tambourine (tambourine_shake.wav)" by Samulis  https://freesound.org/s/375722/
+"frog croak.wav" by benjibeastr  https://freesound.org/s/377109/
+"Ratchet - Stahlwille - Tighten 1 short" by ldezem  https://freesound.org/s/386207/
+"Von D - Kick 2.wav" by Von-D  https://freesound.org/s/387931/
+"Fabric Flap.wav" by akennedybrewer  https://freesound.org/s/389170/
+"Footsteps boots.wav" by gpag1  https://freesound.org/s/392483/
+"Group_Yay_Cheer.wav" by Stevedrums  https://freesound.org/s/393402/
+"Fireplace.wav" by jovanovich  https://freesound.org/s/394754/
+"Welding_Electric Sparks.wav" by weaveofkev  https://freesound.org/s/396240/
+"owl.wav" by Anthousai  https://freesound.org/s/398734/
+"WoodType_1_Footstep_LeatherBoot.wav" by monte32  https://freesound.org/s/405112/
+"goose_1.wav" by penetrermind  https://freesound.org/s/405500/
+"Roar.wav" by waxsocks  https://freesound.org/s/410343/
+"running in grass" by ETM654  https://freesound.org/s/411148/
+"Field recording bicycle bell recording with zoom h2n" by Garuda1982  https://freesound.org/s/417076/
+"Monkey Imitation 1" by AntumDeluge  https://freesound.org/s/417817/
+"Monkey Imitation 3" by AntumDeluge  https://freesound.org/s/417823/
+"Strong Melee Swing" by SypherZent  https://freesound.org/s/420670/
+"ship horn very close" by tierrafilm  https://freesound.org/s/420716/
+"SDR-03.wav" by AKUSTIKA  https://freesound.org/s/422292/
+"Footsteps_Dirt_02.wav" by IPaddeh  https://freesound.org/s/422854/
+"male grunt.wav" by lipalearning  https://freesound.org/s/427972/
+"sheep bleat sound" by Garuda1982  https://freesound.org/s/428103/
+"18-ClockTicking.wav" by cazadordoblekatana  https://freesound.org/s/429112/
+"26-Roar.wav" by cazadordoblekatana  https://freesound.org/s/429124/
+"Short Increasing Rumble" by epicdude959  https://freesound.org/s/431390/
+"Ghost sigh2.wav" by DissingCreeps  https://freesound.org/s/431980/
