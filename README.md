@@ -1,9 +1,5 @@
 # Wallop
 
-**[Play it in your browser](https://charlie45743.github.io/wallop/)** on a computer, with a keyboard or gamepad. Nothing to install.
-
-This is a test version. Found a bug or got an idea? [Tell me here](https://github.com/Charlie45743/wallop/issues), with the version number from the title screen.
-
 Side-view horde roguelike. Slide down hills, slam into crowds, wake the boss, reach the next stage. Six stages in every run, ending in The Toybox. 9 heroes each with a special move, 30 weapons that each evolve, 76 items, 37 enemies, 6 bosses, 6 mini-bosses, 12 outlaws, 93 quests, four difficulties and ten challenge levels.
 
 A mini-boss drops in partway through every stage, and the clock stops while you fight. The gate stays locked until it is beaten, though knocking on the gate calls it early. Each is made of something different (hedge, gold, stained glass, wool, china, paper) and carries a trophy item you cannot find anywhere else.
@@ -38,6 +34,7 @@ Gamepads work too.
 - `node tools/sim.mjs 60 normal .35` plays full runs without graphics to check difficulty. The last number is how much damage the bot takes: 1 is reckless, .35 is careful. Set `HERO=bins,dunk` to pick who plays, and `STRONG=2` for a player with a very good build
 - `node tools/probe.mjs weapons` (or `outlaws`, `events`, `mobs`, `minis`) checks one kind of thing on its own
 - `node tools/gallery.mjs icons|mobs|heroes|shots|props|minis out.png [names]` draws a contact sheet of sprites without the full bake
+- `node tools/backview.mjs out.png a 2` draws a stage's background on its own (`a` to `f`)
 - `node tools/pace.mjs 1 80` plays a fresh save run after run and spends as it goes, to check how long the unlocks last
 - `node tools/music.mjs` rebuilds the soundtrack (nine tracks; the tunes are in `tools/songs.mjs`)
 - `node tools/sfx.mjs` rebuilds the recorded sounds (the raw recordings are not in this repository). Sources and licences are in `audio/CREDITS.txt` (all CC0)

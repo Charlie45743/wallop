@@ -45,7 +45,7 @@ precision highp float;in vec2 u;uniform sampler2D uT;uniform vec2 uD;out vec4 o;
 const PR=`#version 300 es
 precision highp float;in vec2 u;uniform sampler2D uS,uU,uB1,uB2;uniform vec2 uOff,uIn,uPx;uniform float uScale,uVig,uDesat;uniform vec4 uFlash;uniform vec3 uGrade;out vec4 o;${BAY}
 void main(){vec2 f=vec2(gl_FragCoord.x,uPx.y-gl_FragCoord.y)/uScale;vec2 g=f+uOff;ivec2 q=ivec2(clamp(floor(g),vec2(0),uIn-1.));vec3 c=texelFetch(uS,ivec2(q.x,int(uIn.y)-1-q.y),0).rgb;vec2 gq=floor(g)+.5,b=vec2(gq.x/uIn.x,1.-gq.y/uIn.y);c+=texture(uB1,b).rgb*.5+texture(uB2,b).rgb*.65;
- c=mix(vec3(dot(c,vec3(.3,.59,.11))),c,1.-uDesat);c*=uGrade;vec2 v=u-.5;float k=dot(v,v);{vec2 w=(floor(f)+.5)*uScale/uPx-.5;float kv=dot(w,w);c*=1.-uVig*.8*floor(smoothstep(.16,.62,kv)*5.+bay(floor(f))+.5)/5.;}c=mix(c,uFlash.rgb,uFlash.a*smoothstep(.05,.5,k));
+ c=mix(vec3(dot(c,vec3(.3,.59,.11))),c,1.-uDesat);c*=uGrade;c=mix(c,c*c*(3.-2.*c),.3);vec2 v=u-.5;float k=dot(v,v);{vec2 w=(floor(f)+.5)*uScale/uPx-.5;float kv=dot(w,w);c*=1.-uVig*.8*floor(smoothstep(.16,.62,kv)*5.+bay(floor(f))+.5)/5.;}c=mix(c,uFlash.rgb,uFlash.a*smoothstep(.05,.5,k));
  vec4 U=texelFetch(uU,ivec2(int(f.x),int(uIn.y)-1-int(f.y)),0);c=c*(1.-U.a)+U.rgb;o=vec4(c,1);}`;
 export async function createGL(canvas,assets){
   const gl=canvas.getContext('webgl2',{antialias:false,alpha:false,powerPreference:'high-performance',preserveDrawingBuffer:false});if(!gl)throw new Error('WebGL2 is not available in this browser.');
